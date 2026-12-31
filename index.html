@@ -1,14 +1,13 @@
+<!-- Save as index.html in the MAIN page of your "new-year" repository (not inside a folder), commit, wait 2 minutes, then press Ctrl+F5 -->
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>A letter for 2027</title>
-<meta name="claude:search" content="A sealed New Year letter that stays locked with a countdown until midnight on 1 January 2027, then can be opened and read. A night-blue envelope and paper letter.">
+<title>For you, my love</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{box-sizing:border-box;--bg:#4a1b3a;--ink:#fff0f5;--env:#e58aab;--flap:#f4abc4;--seal:#ffd1dc;--paper:#fff7f9;--text:#4a1b3a;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
+:root{box-sizing:border-box;--bg:#4a1b3a;--ink:#fff0f5;--env:#e58aab;--flap:#f4abc4;--seal:#ffd1dc;--paper:#fff7f9;--text:#4a1b3a}
 body{margin:0;min-height:90vh;display:grid;place-content:center;justify-items:center;gap:24px;padding:24px;background:var(--bg);color:var(--ink);font:400 18px/1.6 Fraunces,Georgia,serif;text-align:center}
 h1{margin:0;font-size:2rem;font-weight:600}
 p{margin:0}
@@ -18,14 +17,13 @@ p{margin:0}
 #time{font-size:2rem;font-variant-numeric:tabular-nums}
 button{font:600 1.1rem Fraunces,Georgia,serif;background:var(--seal);color:var(--text);border:0;border-radius:40px;padding:14px 32px;cursor:pointer}
 button:disabled{opacity:.45;cursor:default}
-article{max-width:34em;background:var(--paper);color:var(--text);padding:32px 26px;border-radius:4px;text-align:left}
+article{max-width:34em;background:var(--paper);color:var(--text);padding:32px 26px;border-radius:4px;text-align:left;border:3px double #e58aab}
 article p+p{margin-top:1em}
+article:before,article:after{content:"🌸 ❤️ 🌹 💕 🌷 ❤️ 🌸";display:block;text-align:center;margin:8px 0}
 [hidden]{display:none!important}
 .deco{position:fixed;top:-40px;pointer-events:none;animation:fall linear infinite}
 @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.deco{animation:none;top:auto;bottom:8px}}
-article{border:3px double #e58aab}
-article:before,article:after{content:"🌸 ❤️ 🌹 💕 🌷 ❤️ 🌸";display:block;text-align:center;margin:8px 0}
 </style>
 </head>
 <body>
